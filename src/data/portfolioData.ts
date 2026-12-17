@@ -2,7 +2,7 @@ export const personalInfo = {
   name: "VARUN RAMESH JANGALE",
   title: "Frontend Engineer · React.js · Angular · AI-Integrated Web Applications",
   description:
-    "Frontend Engineer with 2+ years of production experience building scalable, high-performance web applications using React.js and Angular 14. Delivered integrations including payment gateways, real-time systems, Google Maps, and a Gemini-LLM-powered conversational chatbot. Actively upskilling in system design and full-stack engineering.",
+    "Frontend Engineer with 3+ years of production experience building scalable, high-performance web applications using React.js and Angular 14. Delivered user-specific access permission systems, payment gateways, real-time systems, Google Maps, data-heavy reporting for 1 lakh+ users, and a Gemini-LLM-powered conversational chatbot. Actively upskilling in system design and full-stack engineering.",
   email: "varunrameshjangale93@gmail.com",
   phone: "+91-7349793037 / +91-7996456993",
   location: "Belgaum, Karnataka",
@@ -48,8 +48,32 @@ export const projects = [
   {
     title: "AI Chatbot Integration — Xpanse Admin Panel",
     description:
-      "Architected and integrated a Gemini-LLM-powered conversational chatbot into the Xpanse admin panel, including multi-step API orchestration, function-calling schemas, and graceful error/fallback handling for production reliability.",
+      "Architected and integrated a Gemini-LLM-powered conversational chatbot into the Xpanse admin panel with 20+ function-calling tools, multi-step API orchestration, and graceful error/fallback handling for production reliability.",
     technologies: ["Gemini LLM", "React.js", "REST APIs", "Function-calling", "Prompt engineering"],
+    githubUrl: "https://github.com/Varun1206Tom",
+    demoUrl: "#"
+  },
+  {
+    title: "Xpanse Admin Panel",
+    description:
+      "Built a fully responsive admin panel using React.js, CoreUI, and SCSS covering menu management, order tracking, reports, coupons, product and catalog management, and user administration. Added user-specific, component-level permissions: admins grant each user view, add, edit or delete access, or hide a component entirely. Includes a multi-outlet reporting suite with background job queuing, a polling download manager and Excel exports, and search optimized for 1 lakh+ users with debounce and server-side pagination.",
+    technologies: ["React.js", "Redux", "CoreUI", "SCSS", "Chart.js", "REST APIs", "Google Maps API", "Html5", "CSS3"],
+    githubUrl: "https://github.com/Varun1206Tom",
+    demoUrl: "#"
+  },
+  {
+    title: "LuvSweet Admin Dashboard",
+    description:
+      "Built a React admin dashboard for the LuvSweet brand with coupon management (Excel upload, user allocation with search, paginated allocation modals) and product management with quick create, duplicate and tabbed edit flows.",
+    technologies: ["React.js", "REST APIs", "Html5", "CSS3", "Responsive Design"],
+    githubUrl: "https://github.com/Varun1206Tom",
+    demoUrl: "#"
+  },
+  {
+    title: "XP StockFlow",
+    description:
+      "Built a responsive multi-tab logistics dashboard with real-time search, filtering and dynamic sorting for logistics staff. Live on Google Play and the App Store via WebView.",
+    technologies: ["React.js", "Tailwind CSS", "REST APIs", "WebView", "Responsive Design"],
     githubUrl: "https://github.com/Varun1206Tom",
     demoUrl: "#"
   },
@@ -59,6 +83,21 @@ export const projects = [
     technologies: ["React.js", "SCSS", "Html5", "CSS3", "Material UI", "Redux", "CC Avenue", "Google Maps API", "Socket.IO", "Razor Pay"],
     // githubUrl: "https://github.com/Varun1206Tom",
     demoUrl: "https://xpansecafe.com/"
+  },
+  {
+    title: "Xpanse Investor SPA",
+    description: "Built a mobile-first franchise inquiry platform with responsive form submission.",
+    technologies: ["React.js", "SCSS", "Responsive Design"],
+    githubUrl: "https://github.com/Varun1206Tom",
+    demoUrl: "#"
+  },
+  {
+    title: "3D House Portfolio",
+    description:
+      "Building a 3D house-walkthrough portfolio where each room represents a section of my resume, using 3D scenes and scroll and motion animations.",
+    technologies: ["React.js", "Vite", "Three.js / React Three Fiber", "GSAP", "Framer Motion", "Tailwind CSS"],
+    githubUrl: "https://github.com/Varun1206Tom",
+    demoUrl: "#"
   },
   {
     title: "Hirva Website Clone",
@@ -104,16 +143,6 @@ export const projects = [
     githubUrl: "https://github.com/Varun1206Tom",
     demoUrl: "#"
   },
-
-
-  {
-    title: "Xpanse Admin Panel",
-    description: "Built a fully responsive admin panel using React.js, CoreUI, and SCSS, with optimized UI/UX for seamless navigation across key modules including menu management, order tracking, and user administration.",
-    technologies: ["React.js", "CoreUI", "SCSS", "REST APIs", "Google Maps API", "Redux", "Html5", "CSS3"],
-    githubUrl: "https://github.com/Varun1206Tom",
-    demoUrl: "#"
-  },
-
   {
     title: "BexCart Website, Admin Panel & Vendor Panel",
     description: "Handled order reliability logic with webhook fallback mechanism. Built vendor-specific modules to manage product listings, inventory, and sales with real-time API integration for synchronized dashboards.",
@@ -198,10 +227,14 @@ export const experience = [
     location: "Panaji, Goa",
     period: "Dec 2023 - Present",
     achievements: [
-      "Built and shipped a React.js admin panel managing vendors, admin users, products, procurements and more with role-based access control across 12 modules",
-      "Architected a Redux permission system controlling edit, delete, and module visibility for 5 distinct user roles",
-      "Designed and integrated a Gemini-LLM-powered chatbot into the Xpanse admin panel, handling multi-step API orchestration and function-calling schemas",
-      "Integrated Razorpay and CCAvenue payment gateways into a customer-facing café ordering platform",
+      "Built and shipped the Xpanse React.js admin panel managing vendors, admin users, products, procurements and more, with user-specific, component-level permissions: admins grant each user view, add, edit or delete access, or hide a component entirely",
+      "Optimized search and reports for 1 lakh+ users with debounce and server-side pagination, cutting unnecessary API calls and UI lag on data-heavy screens",
+      "Built a multi-outlet reporting suite (Orders, Product Sales, Coupons, Add-on Sales, Logistics Pickup, Subscription Consumption) with background job queuing, a polling download manager and backend-generated Excel exports",
+      "Built coupon management for the LuvSweet and Xpanse admin panels: Excel upload, user allocation with search, paginated allocation modals and a multi-step allocate form",
+      "Built product and catalog management: quick create, duplicate and tabbed edit flows, a Live Product Builder with mobile and desktop preview, and a menu catalog grouped by parent categories",
+      "Built outlet dashboards with Chart.js health-score charts and stock alerts, and the Stock Flow mobile web app for logistics staff, live on Google Play and the App Store via WebView",
+      "Designed and integrated a Gemini-LLM-powered chatbot into the Xpanse admin panel with 20+ function-calling tools, multi-step API orchestration and graceful AI error handling",
+      "Integrated Razorpay, CCAvenue and Cashfree payment gateways into a customer-facing café ordering platform",
       "Implemented Socket.IO for real-time menu product updates and order status",
       "Implemented a webhook fallback mechanism ensuring 99%+ order creation reliability during payment gateway timeouts",
       "Integrated Google Maps API for delivery location features and converted 8+ Figma designs into pixel-perfect, responsive production UI components"
